@@ -1,15 +1,14 @@
 {
-  "name": "untitled",
+  "name": "neuroaction-frontend",
   "version": "1.0.0",
-  "description": "",
-  "main": "dist/index.js",
+  "description": "Interface web em Next.js para visualizar uma simulação neural 3D com neurônios, sinapses e painel de controle.",
   "scripts": {
-    "build": "tsc",
-    "dev": "next dev"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@react-three/drei": "^10.7.7",
-    "@react-three/fiber": "^9.5.0",
     "@types/three": "^0.183.1",
     "next": "^16.1.6",
     "react": "^18.2.0",
@@ -17,8 +16,8 @@
     "three": "^0.183.2"
   },
   "devDependencies": {
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
     "typescript": "^5.1.6"
   },
   "private": true
