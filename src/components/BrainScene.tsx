@@ -11,8 +11,10 @@ const NUM_SYNAPSES      = 800;
 const SYNAPSE_PTS       = 10;
 const PULSE_PARTICLES   = 120;
 const BG_PARTICLES      = 200;
-const API_URL           = 'http://localhost:8080/brain/state';
-const THOUGHT_API_URL   = 'http://localhost:8080/brain/thought';
+// URL base do backend; sobrescreva com NEXT_PUBLIC_API_URL (ver .env.example).
+const API_BASE_URL      = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:8080';
+const API_URL           = `${API_BASE_URL}/brain/state`;
+const THOUGHT_API_URL   = `${API_BASE_URL}/brain/thought`;
 
 /* ===================================================================
  *  INTERFACE DO BACKEND

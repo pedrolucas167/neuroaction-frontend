@@ -7,12 +7,10 @@ Interface web em Next.js para visualizar uma simulação neural 3D com neurônio
 - React
 - TypeScript
 - Three.js
-- @react-three/fiber
-- @react-three/drei
 
 ## Pré-requisitos
 - Node.js instalado
-- Backend em execução em `http://localhost:8080`
+- Backend em execução (padrão: `http://localhost:8080`; sobrescreva com a variável `NEXT_PUBLIC_API_URL`, ver `.env.example`)
 
 ## Instalação
 ```bash
@@ -34,8 +32,8 @@ npm run build
 - A cena 3D e os controles ficam em `src/components/BrainScene.tsx`.
 - O HUD está em `src/components/HUD.tsx`.
 - O frontend consome os endpoints:
-  - `GET http://localhost:8080/brain/state`
-  - `GET/POST http://localhost:8080/brain/thought`
+  - `GET {NEXT_PUBLIC_API_URL}/brain/state`
+  - `GET/POST {NEXT_PUBLIC_API_URL}/brain/thought`
 
 ## Autoria
 Pedro Lucas Ramos de Oliveira Marques
